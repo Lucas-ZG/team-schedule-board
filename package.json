@@ -10,7 +10,7 @@
     "test": "node scripts/run-tests.mjs"
   },
   "dependencies": {
-    "@hyunbinseo/holidays-kr": "^4.2026.0",
+    "@hyunbinseo/holidays-kr": "^5.2027.3",
     "@supabase/supabase-js": "latest",
     "next": "latest",
     "react": "latest",

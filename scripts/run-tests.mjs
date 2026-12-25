@@ -13,6 +13,7 @@ const suites = [
   "src/lib/memberLabel.test.mjs",
   "src/lib/displayName.test.mjs",
   "src/lib/appVersion.test.mjs",
+  "src/lib/koreaHolidays.test.mjs",
 ];
 
 let failed = false;
